@@ -51,7 +51,7 @@ These two games stay in the repository for [Thinking rehearsals](../scripts/dev/
 | [examples/](./) | [The Bell in the Fog](bell-in-the-fog/) and [The Night Post](the-night-post/) | Local play and [Thinking rehearsals](../scripts/dev/) |
 | `lantern-games/` | The Dragon’s Small Lair, Telling the Bees and the Thinking edition of The Hollow That Answers | Local play and publisher tests |
 
-See [how to test with published games](../docs/local-development.md#test-with-the-published-games) for checkout setup. The [UAI Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog) lists the available games. Submit game files to [Lantern Games](https://github.com/twiddlingbits/lantern-games/blob/main/docs/contributing.md). Keep keys, local notes and generated files out. The site sends only listings, covers and public assets to browsers and keeps solutions on the server.
+See [how to test with published games](../docs/local-development.md#test-with-the-published-games) for checkout setup. The [UAI Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog) lists the available games. Authors can [request a catalog review](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#submit-an-adventure) with a link to their release. Keep keys, local notes and generated files out. The site sends only listings, covers and public assets to browsers and keeps solutions on the server.
 
 Keep tiny mechanic fixtures with the tests that use them, the starter in [the Thinking template](../templates/the-last-ferry/) and private imports and saves outside Git.
 

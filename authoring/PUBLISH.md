@@ -89,15 +89,15 @@ Sign in with `npm login` and publish the reviewed archive with `npm publish /pat
 
 ## Submit to Take a Lantern
 
-This is the simplest way to share a link if you’re happy for your source to be public. [Take a Lantern](https://www.takealantern.com/) provides the browser player, the Game Master and the saves for published games. Neither you nor your players need to provide an API key.
+[Take a Lantern](https://www.takealantern.com/) provides the browser player, the Game Master and saves for published games. The site reviews games before listing them.
 
 1. [Playtest the story](PLAY.md#test-a-change) yourself. Ask an AI assistant to play as a player without reading the module or a walkthrough.
-2. Prepare a [listing and cover](#write-a-catalog-listing). Put them in a top-level folder such as `the-last-ferry-thinking/` with `module.aak.md` and the media your game uses. Keep the ID in the module unchanged. Leave `node_modules/`, `package.json`, `package-lock.json`, `AGENTS.md` and private files in your project.
-3. Follow the [submission checklist](https://github.com/twiddlingbits/lantern-games/blob/main/docs/contributing.md) and open a pull request in Lantern Games. Describe what you and the AI tried. Include credits and permissions. Test files are optional.
+2. Prepare a [listing and cover](#write-a-catalog-listing). Put them in a top-level folder such as `the-last-ferry-thinking/` with `module.aak.md` and the media your game uses. Keep the ID in the module unchanged. Map a game key to its listing in the publisher’s `package.json` under `uai.listings`. Keep project tools, tests and private files out of the playable files.
+3. Publish the game in your own repository. Follow the [catalog checklist](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md) to request a review. Link your release and listing, summarize both playtests and include credits and permissions.
 
-The maintainers review your game, add it to the menu, test it on the website and publish it in a separate release.
+Take a Lantern reviews games separately before hosting them.
 
-For generated art, check the [prompt history](ILLUSTRATIONS.md#keep-a-prompt-history) for private material before sharing the source. Lantern Games accepts `ART-PROMPTS.md` beside the module.
+For generated art, check the [prompt history](ILLUSTRATIONS.md#keep-a-prompt-history) for private material before sharing your source.
 
 ### Write a catalog listing
 
