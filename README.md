@@ -71,7 +71,7 @@ Play through your scenarios yourself or ask another player. Add `--playtest` to 
 
 ## Publish your adventure
 
-To submit your adventure for free publication on [Take a Lantern](https://www.takealantern.com/), open a pull request in the [UAI Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog#submit-an-adventure). Submissions are public, including solutions. You can also [host your own game](authoring/PUBLISH.md), package a desktop app with Electron or connect a mobile client to a hosted server.
+To request review for [Take a Lantern](https://www.takealantern.com/), publish your game in your own repository and [open a catalog issue](https://github.com/twiddlingbits/universal-adventure-catalog/issues/new) with a link to your release. See the [submission guide](authoring/PUBLISH.md#submit-to-take-a-lantern). You can also [host your own game](authoring/PUBLISH.md), package a desktop app with Electron or connect a mobile client to a hosted server.
 
 ## Use the toolkit in an existing project
 

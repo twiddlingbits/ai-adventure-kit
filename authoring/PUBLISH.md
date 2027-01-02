@@ -89,15 +89,15 @@ Sign in with `npm login` and publish the reviewed archive with `npm publish /pat
 
 ## Submit to Take a Lantern
 
-This is the simplest way to share a link if you’re happy for your source to be public. [Take a Lantern](https://www.takealantern.com/) provides the browser player, the Game Master and the saves for published games. Neither you nor your players need to provide an API key.
+[Take a Lantern](https://www.takealantern.com/) provides the browser player, the Game Master and the saves for published games. Neither you nor your players need to provide an API key.
 
 1. [Playtest the story](PLAY.md#test-a-change) yourself. Ask an AI assistant to play as a player without reading the module or a walkthrough.
 2. Prepare a [listing and cover](#write-a-catalog-listing). Put them in a top-level folder such as `the-last-ferry-thinking/` with `module.aak.md` and the media your game uses. Keep the ID in the module unchanged. Leave `node_modules/`, `package.json`, `package-lock.json`, `AGENTS.md` and private files in your project.
-3. Follow the [submission checklist](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#submit-an-adventure) and open a pull request in the UAI Adventure Catalog. Describe what you and the AI tried. Include credits and permissions. Test files are optional.
+3. Publish a release in your own repository. Follow the [submission checklist](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md) and [open a catalog issue](https://github.com/twiddlingbits/universal-adventure-catalog/issues/new) with links to your release and listing. Include credits, permissions and playtest results.
 
-The maintainers review your game, add it to the menu, test it on the website and publish it in a separate release.
+Keep the source, media and tests in your repository. The maintainers review catalog inclusion and hosting on Take a Lantern separately.
 
-For generated art, check the [prompt history](ILLUSTRATIONS.md#keep-a-prompt-history) for private material before sharing the source. The catalog accepts `ART-PROMPTS.md` beside the module.
+For generated art, check the [prompt history](ILLUSTRATIONS.md#keep-a-prompt-history) for private material before sharing the source. Keep `ART-PROMPTS.md` in your own project.
 
 ### Write a catalog listing
 

@@ -1,6 +1,6 @@
 # Adventures
 
-**Edit one folder per adventure.** Keep the story, cover, pictures, notes, walkthroughs and test cases together. You can move the folder without changing the game. The `lantern-games` publisher maps each edition’s selector to a relative `listing.json` path in `package.json` under `uai.listings`. The [local menu](local-menu.json) adds test games using paths relative to the repository root. Each list controls display order. Add drafts only to the local menu.
+**Edit one folder per adventure.** Keep the story, cover, pictures, notes, walkthroughs and test cases together. You can move the folder without changing the game. The `aw-uai-kit-adventures` publisher maps each edition’s selector to a relative `listing.json` path in `package.json` under `uai.listings`. The [local menu](local-menu.json) adds test games using paths relative to the repository root. Each list controls display order. Add drafts only to the local menu.
 
 ## What goes in the folder
 
@@ -49,7 +49,7 @@ These two games stay in the repository for [Thinking rehearsals](../scripts/dev/
 | Folder | Purpose | Where it can run |
 | --- | --- | --- |
 | [examples/](./) | [The Bell in the Fog](bell-in-the-fog/) and [The Night Post](the-night-post/) | Local play and [Thinking rehearsals](../scripts/dev/) |
-| `lantern-games/` | The Dragon’s Small Lair, Telling the Bees and the Thinking edition of The Hollow That Answers | Local play and publisher tests |
+| `aw-uai-kit-adventures/` | The Dragon’s Small Lair, Telling the Bees and the Thinking edition of The Hollow That Answers | Local play and publisher tests |
 
 See [how to test with published games](../docs/local-development.md#test-with-the-published-games) for checkout setup. The [UAI Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog) provides discovery and submission guidance. Keep keys, local notes and generated files out. The site sends only listings, covers and public assets to browsers and keeps solutions on the server.
 

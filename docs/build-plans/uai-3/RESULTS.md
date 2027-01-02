@@ -23,7 +23,7 @@ A selector locates a listing. The listing identifies the game and edition. The e
 
 Follow the [local reference setup](../uai-1/RESULTS.md#try-the-offline-rehearsal). Run `node tests/uai/ferry.mjs ansi` here or `node tests/uai/orchard.ts ansi typescript` in the matching Classic checkout. Use `plain` for a text terminal. The Ferry prints its offline rehearsal commands. The Classic launcher also accepts `json`.
 
-For the four installed games follow `lantern-games/docs/maintaining.md` and use its `scripts/check-installed.mjs`. Local archive SHA-256 values identify the actual builds used.
+For the four installed games follow `aw-uai-kit-adventures/docs/maintaining.md` and use its `scripts/check-installed.mjs`. Local archive SHA-256 values identify the actual builds used.
 
 | Candidate | SHA-256 |
 | --- | --- |

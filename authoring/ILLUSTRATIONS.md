@@ -494,7 +494,7 @@ Follow the [visual playtest checklist](PLAYTEST.md#inspect-the-pictures-on-every
 
 Use 1–64 unique filenames such as `basket-full.webp`. Before the extension, use 1–59 lowercase letters, digits or hyphens, beginning with a letter or digit. Use one line for each description (up to 320 characters) and text alternative (up to 1,000). The private list sent to the model can take up to 12,000 bytes. Keep both source and built `images.json` within 64 KiB, each WebP or WebM within 4 MiB and all pictures together within 24 MiB.
 
-Run `npx aak check` in the adventure folder. Then [playtest](PLAY.md) with the player window at both phone and laptop sizes. If you have the `lantern-games` publisher source, compare the pictures and scene descriptions in `telling-the-bees-thinking/images/` to see how *Telling the Bees* handles a changing view.
+Run `npx aak check` in the adventure folder. Then [playtest](PLAY.md) with the player window at both phone and laptop sizes. If you have the `aw-uai-kit-adventures` publisher source, compare the pictures and scene descriptions in `telling-the-bees-thinking/images/` to see how *Telling the Bees* handles a changing view.
 
 AI Adventure Kit finds the `images` folder automatically. After changing the pictures, restart the browser preview with `npx aak serve` and begin a fresh game. The checker verifies the list, file headers and references between pictures. Start twice to see whether the Game Master picks the right view and keeps hidden routes, items and handouts out of sight. Open each picture to see what it actually shows.
 

@@ -38,7 +38,7 @@ Players can type commands throughout the game. In illustrated scenes they can al
 
 [Take a Lantern](https://www.takealantern.com/) covers the cost of running the AI Game Master. Players need only a browser, with no AI subscription or API key. The [Universal Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog) lists games built with both [AI Adventure Kit](https://github.com/twiddlingbits/ai-adventure-kit) and [Classic Adventure Kit](https://github.com/twiddlingbits/classic-adventure-kit).
 
-To submit your adventure for free publication on Take a Lantern, open a [pull request in the Universal Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog#submit-an-adventure).
+To request review for Take a Lantern, publish your game in your own repository and [open a catalog issue](https://github.com/twiddlingbits/universal-adventure-catalog/issues/new) with a link to your release. Follow the [submission checklist](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md).
 
 ## Try AI Adventure Kit
 
