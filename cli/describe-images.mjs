@@ -73,7 +73,7 @@ function blindReview({art,hash}) {
       "Check the entire clip against the expected and absent details, including the join for IDs in loopStarts or the final pose otherwise. Record times for conflicts, " +
       "including brief misleading events. Keep the coverage report outside the game. " +
       "Follow ILLUSTRATIONS.md. Report omissions, unexpected details and unchecked views. " +
-      "Append prompt history to ART-PROMPTS.md. Report clear corrections and ask about story choices. " +
+      "Report clear corrections and ask about story choices. " +
       "Keep selection conditions in each private description. Skip unchecked and reverse views. " +
       "Pipe {revision, images:[{file,description}]} to describe-images --apply. Remove the temporary copies when done.",
     revision: hash, key

@@ -20,6 +20,11 @@ const archive = fileURLToPath(new URL("../../dist/ai-adventure-kit-" + manifest.
 const options = { env: { ...process.env, AI_ADVENTURE_CATALOG: join(root,"not-present") }, cwd: root, windowsHide: true, encoding: "utf8", timeout: 60_000 };
 const run = (cwd, ...args) => execFileSync(process.execPath, [bin, ...args], { ...options, cwd });
 
+function checkOptionalArtNotes(guide) {
+  assert.match(guide, /\b(?:optional|you may keep)\b[^.\n]*ART-PROMPTS\.md/i);
+  assert.doesNotMatch(guide, /\bappend\b[^.\n]*ART-PROMPTS\.md/i);
+}
+
 function terminal(cwd, ...flags) {
   return exerciseTerminal(cwd,[bin,"play",...flags],[bin,"gm"],options.env);
 }
@@ -281,7 +286,7 @@ try {
   assert.match(entry, /package\/APPS\.md/);
   assert.match(entry, /authoring\/MODULE\.md/);
   for (const guide of [entry,readFileSync(join(pkg,"authoring/ILLUSTRATIONS.md"),"utf8")]) {
-    assert.match(guide,/ART-PROMPTS\.md/);
+    checkOptionalArtNotes(guide);
     assert.match(guide,/describe-images/);
     assert.match(guide,/aak video/);
   }
@@ -465,7 +470,7 @@ try {
   assert.match(guide, /npx aak play`/);
   assert.match(guide, /npx aak gm next --wait/);
   assert.match(guide, /play --openai/);
-  assert.match(guide,/ART-PROMPTS\.md/);
+  checkOptionalArtNotes(guide);
   assert.match(guide,/describe-images/);
   assert.match(guide,/PLAYTEST\.md/);
   assert.match(run(cwd, "check"), /Valid thinking adventure the-last-ferry/);
@@ -523,7 +528,10 @@ try {
   writeFileSync(imagesFile, JSON.stringify({theme:"journal", images:[
     {file,kind:"location",description:"At the dock.",caption:"A dock."}
   ]}));
-  const {review,revision,key} = JSON.parse(run(cwd,"describe-images"));
+  const {review,revision,key,coordinator} = JSON.parse(run(cwd,"describe-images"));
+  assert.match(coordinator, /Send ONLY review/);
+  assert.doesNotMatch(coordinator, /ART-PROMPTS|prompt history/i);
+  assert.doesNotMatch(JSON.stringify(review), /ART-PROMPTS|Private author history|dock\.webp/i);
   const [copy] = readdirSync(review.directory);
   assert.equal(key[copy],file);
   assert.deepEqual(readFileSync(join(review.directory,copy)), readFileSync(join(dir,file)));
