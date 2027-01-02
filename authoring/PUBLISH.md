@@ -11,6 +11,7 @@ Who do you want to play your game? If you’re handing a laptop to a friend, you
 | I want to… | Start here |
 | --- | --- |
 | Watch someone try the first puzzle | [Run it on my computer](#run-it-on-your-computer) |
+| List a game in the Universal Adventure Catalog | [Publish a GitHub release](#release-your-game-on-github) |
 | Let players launch an ANSI terminal game with `npx` | [Publish on npm](#publish-a-terminal-game-on-npm) |
 | Share a browser link without running a service | [Submit to Take a Lantern](#submit-to-take-a-lantern) |
 | Keep control of the website and the game | [Host my own game](#host-your-own-game) |
@@ -40,7 +41,21 @@ From the adventure folder, run `npx aak check` and `npx aak test`. Then choose a
 
 Open the address printed in the terminal. It works on that computer. For a terminal game, use `npx aak play` or `npx aak play --ansi` instead. To test with a friend, let them take the keyboard and watch where they hesitate. The preview’s saves disappear when it stops.
 
+## Release your game on GitHub
+
+Install AI Adventure Kit from npm. To list a game in the Universal Adventure Catalog, publish the playable files in a GitHub release. A game can be listed without publishing it on npm.
+
+Follow the [GitHub release guide](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/publishing.md) to set up your game repository. Use Node.js 24 or newer. To install the Universal Adventure Interface (UAI) command in your project, run `npm install --save-dev universal-adventure-interface@0.1.0`. If you already have this version installed globally, skip that step. Add the release scripts from the guide to your game’s `package.json`.
+
+Prepare the [listing and cover](#write-a-catalog-listing). Put them beside `module.aak.md` in a game folder such as `the-last-ferry-thinking/`. Include the media the game uses. Map the game key to its listing in `package.json` under `uai.listings`. Keep project tools, tests and private files out of the download.
+
+From a clean commit, run `npm run release` to test the game and build a `.tgz` file in `dist/`. Inspect the files before sharing them. Once the same commit is on your repository’s default branch, sign in to the GitHub CLI and run `npm run release -- --draft`. Review the draft on GitHub, then publish it when you’re ready.
+
+[Request a catalog review](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#submit-an-adventure) with a link to the published release. Include the game key, credits, permissions and playtest results. Take a Lantern reviews games separately for hosting.
+
 ## Publish a terminal game on npm
+
+This is an optional way to give players a single `npx` command. Use a separate distribution folder for the terminal launcher.
 
 Players with Node.js 24 or newer can launch your game in a modern shell. An active coding assistant still needs to play the Game Master. The package includes your module, so anyone who installs it can read the story and its secrets.
 
@@ -92,10 +107,8 @@ Sign in with `npm login` and publish the reviewed archive with `npm publish /pat
 [Take a Lantern](https://www.takealantern.com/) provides the browser player, the Game Master and saves for published games. The site reviews games before listing them.
 
 1. [Playtest the story](PLAY.md#test-a-change) yourself. Ask an AI assistant to play as a player without reading the module or a walkthrough.
-2. Prepare a [listing and cover](#write-a-catalog-listing). Put them in a top-level folder such as `the-last-ferry-thinking/` with `module.aak.md` and the media your game uses. Keep the ID in the module unchanged. Map a game key to its listing in the publisher’s `package.json` under `uai.listings`. Keep project tools, tests and private files out of the playable files.
-3. Publish the game in your own repository. Follow the [catalog checklist](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md) to request a review. Link your release and listing, summarize both playtests and include credits and permissions.
-
-Take a Lantern reviews games separately before hosting them.
+2. [Release your game on GitHub](#release-your-game-on-github). Check that the game ID in the listing matches the module.
+3. In your catalog review request, say that you would like Take a Lantern to host the game. Link the listing and summarize both playtests.
 
 For generated art, check the [prompt history](ILLUSTRATIONS.md#keep-a-prompt-history) for private material before sharing your source.
 

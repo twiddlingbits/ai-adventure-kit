@@ -22,7 +22,7 @@ Before planning or building, read the [requirements](docs/requirements/README.md
 ## Changes and releases
 
 - Follow [development and push rules](docs/development.md#local-development-and-pushes) and the [package boundary](docs/architecture/README.md#where-code-belongs). This repository owns the Thinking engine, game server, the complete player UI, toolkit, author guides and test adventures.
-- Publish npm only when the owner requests a release. Follow the [release checklist](docs/development.md#npm-releases) through verification and the matching GitHub Release. No separate owner review of the commit, digest or staging page is needed.
+- Publish npm only when the owner requests a release. Follow the [release checklist](docs/development.md#npm-releases) through public npm verification. Source tags and GitHub release notes are optional. No separate owner review of the commit, digest or staging page is needed.
 
 ## Non-negotiable boundaries
 

@@ -60,7 +60,7 @@ Add `--playtest` to `play` or `serve` to keep a [private history](PLAYTEST.md#re
 
 Keep a `tests/` folder beside your story file. Write down a solution, a failed approach and a way to recover. Run `npx aak check` in the adventure folder to validate the files. `npx aak test` runs the same checks and reminds you to rehearse. Play through the scenarios yourself or with a tester and compare the results with your notes.
 
-[Play and test your adventure](PLAY.md) covers both Game Master options. [Publishing your adventure](PUBLISH.md) compares local play, Take a Lantern, your own website, Electron and mobile apps. [Working on the engine itself?](PLAY.md#in-an-engine-checkout) Use the repository commands there.
+[Play and test your adventure](PLAY.md) covers both Game Master options. [Publishing your adventure](PUBLISH.md) explains GitHub releases for the catalog, optional npm games, Take a Lantern, your own website, Electron and mobile apps. [Working on the engine itself?](PLAY.md#in-an-engine-checkout) Use the repository commands there.
 
 ## For your AI assistant
 
