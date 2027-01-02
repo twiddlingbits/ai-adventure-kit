@@ -200,6 +200,8 @@ try {
   const readJSON = file => JSON.parse(readFileSync(file, "utf8"));
   const installedKit = readJSON(join(pkg, "package.json"));
   assert.equal(installedKit.dependencies["universal-adventure-interface"], "latest");
+  assert.deepEqual(installedKit.uai.engines, { "./engine": { displayName: "AI Adventure Kit" } });
+  assert.ok(Object.hasOwn(installedKit.exports, "./engine"));
   // Mirror the runtime dependency tree from the clean install for offline starter creation.
   const installedDependencies = Object.keys(readJSON(join(root, "package-lock.json")).packages)
     .filter(path => path && path !== "node_modules/" + manifest.name)
