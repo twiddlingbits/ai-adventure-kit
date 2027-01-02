@@ -27,9 +27,9 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          repository: twiddlingbits/lantern-games
+          repository: twiddlingbits/aw-uai-kit-adventures
           ref: 94acb7254ebbef899ecb7357a694761eb8dc92af
-          path: .local/lantern-games
+          path: .local/aw-uai-kit-adventures
           persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
@@ -38,7 +38,7 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run test:all
         env:
-          AI_ADVENTURE_CATALOG: .local/lantern-games
+          AI_ADVENTURE_CATALOG: .local/aw-uai-kit-adventures
 
   prepare:
     needs: catalog

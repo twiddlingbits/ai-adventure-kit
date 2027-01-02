@@ -12,7 +12,7 @@ A selector locates a listing. The listing identifies the game and edition. The e
 
 ## Checks
 
-- AI Adventure Kit passed `npm run check`, 332 standalone tests with one catalog skip, all 382 tests with `AI_ADVENTURE_CATALOG` set to the reviewed Lantern Games checkout, 11 UAI tests, `npm run docs:check` and the installed `npm run toolkit:test`. The Bell, Night Post and Ferry source files moved without changing their text.
+- AI Adventure Kit passed `npm run check`, 332 standalone tests with one catalog skip, all 382 tests with `AI_ADVENTURE_CATALOG` set to the reviewed `aw-uai-kit-adventures` checkout, 11 UAI tests, `npm run docs:check` and the installed `npm run toolkit:test`. The Bell, Night Post and Ferry source files moved without changing their text.
 - Classic Adventure Kit passed its native, browser, installed package, UAI and catalog checks. The reviewed launcher could bind a trusted compiled TypeScript game. Automatic discovery selected JSON only.
 - The reference loader opened all four games by package selector, listing, explicit engine and suffix. It rejected mismatched IDs and dates before a model call. The Classic walkthrough took 49 steps and verified the 15 and 10 point endings. Three Thinking games reopened their selected media after a fresh restore and rejected earlier media references.
 - Six scripted responses exercised Thinking startup and a move in each game. No paid model ran. Game Master feedback on issues, entertainment and optional challenges was off. These checks establish media delivery. Playback quality and live Game Master decisions remain outside this check.
@@ -23,14 +23,14 @@ A selector locates a listing. The listing identifies the game and edition. The e
 
 Follow the [local reference setup](../uai-1/RESULTS.md#try-the-offline-rehearsal). Run `node tests/uai/ferry.mjs ansi` here or `node tests/uai/orchard.ts ansi typescript` in the matching Classic checkout. Use `plain` for a text terminal. The Ferry prints its offline rehearsal commands. The Classic launcher also accepts `json`.
 
-For the four installed games follow `lantern-games/docs/maintaining.md` and use its `scripts/check-installed.mjs`. Local archive SHA-256 values identify the actual builds used.
+For the four installed games follow `aw-uai-kit-adventures/docs/maintaining.md` and use its `scripts/check-installed.mjs`. Local archive SHA-256 values identify the actual builds used.
 
 | Candidate | SHA-256 |
 | --- | --- |
 | AI Adventure Kit | `6aeb956144a0ab74ca054c51010802a513d776bac9094c749b6e73592f5acf21` |
 | Classic Adventure Kit | `dc71ed5a24009ddd9bb140aea53962e061ff6bcc02e0666bae6da192a028e752` |
 | Universal Adventure Interface | `6bbadda3d14dc9010069ec5e42f0b91f34b10603eddcc68dcc69d9510ec0cf56` |
-| Lantern Games | `6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6` |
+| `lantern-games` archive | `6475ecbaaa5591a47ecb17bfb0c59dd6938d1cf19e19c658276aa2cd4539ebd6` |
 
 ## Before a hosted switch
 

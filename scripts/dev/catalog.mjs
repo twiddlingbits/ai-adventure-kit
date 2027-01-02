@@ -4,13 +4,13 @@ import { engineId } from "../../adventure/listing.ts";
 import { projectRoot, sourceFile } from "../../adventure/files.mjs";
 
 // Local development only. A missing sibling is fine, a broken checkout is not.
-export const catalogRoot = resolve(process.env.AI_ADVENTURE_CATALOG || join(projectRoot, "..", "lantern-games"));
+export const catalogRoot = resolve(process.env.AI_ADVENTURE_CATALOG || join(projectRoot, "..", "aw-uai-kit-adventures"));
 
 export function hasCatalog(directory = catalogRoot) {
   const info = lstatSync(directory, {throwIfNoEntry:false});
   if (!info && !process.env.AI_ADVENTURE_CATALOG) return false;
   if (!info?.isDirectory() || !lstatSync(join(directory,"package.json"), {throwIfNoEntry:false})?.isFile())
-    throw Error("Expected a lantern-games checkout with package.json at " + directory);
+    throw Error("Expected an aw-uai-kit-adventures checkout with package.json at " + directory);
   return true;
 }
 
@@ -20,7 +20,7 @@ export function thinkingFolders(root = catalogRoot) {
   if (!hasCatalog(root)) return new Map();
   const listings = JSON.parse(sourceFile(root,"package.json")).uai?.listings;
   if (!listings || typeof listings !== "object" || Array.isArray(listings))
-    throw Error("Expected uai.listings in the lantern-games package.json");
+    throw Error("Expected uai.listings in the aw-uai-kit-adventures package.json");
   const folders = new Map();
   for (const [selector,relative] of Object.entries(listings)) {
     if (typeof relative !== "string" || !/^\.\/([a-z0-9][a-z0-9-]*\/)+listing\.json$/.test(relative))
