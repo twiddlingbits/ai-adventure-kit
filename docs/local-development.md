@@ -60,7 +60,7 @@ Run `npm run check` and `npm test` to check the code, build the local player and
 
 ### Test with the published games
 
-Use the `aw-uai-kit-adventures` publisher source checkout for game files and their tests. The [UAI Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog) lists the available games. Authors can [request a catalog review](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#submit-an-adventure) with a link to their release. The publisher’s root `package.json` maps each selector to a relative listing path in `uai.listings`. The local menu and tests use the Thinking editions. The distribution archive omits the tests.
+Use the `aw-uai-kit-adventures` publisher source checkout for game files and their tests. The [UAI Adventure Catalog](https://github.com/twiddlingbits/universal-adventure-catalog) lists the available games. Authors can [request a catalog review](https://github.com/twiddlingbits/universal-adventure-catalog#submit-an-adventure) with a link to their release. The publisher’s root `package.json` maps each selector to a relative listing path in `uai.listings`. The local menu and tests use the Thinking editions. The distribution archive omits the tests.
 
 Place `aw-uai-kit-adventures` beside this checkout or point `AI_ADVENTURE_CATALOG` at the source directory before running tests or starting the local menu. For example, in PowerShell from a kit worktree, use the path to your own checkout.
 

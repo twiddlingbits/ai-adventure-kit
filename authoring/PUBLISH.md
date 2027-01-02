@@ -45,13 +45,13 @@ Open the address printed in the terminal. It works on that computer. For a termi
 
 Install AI Adventure Kit from npm. To list a game in the Universal Adventure Catalog, publish the playable files in a GitHub release. A game can be listed without publishing it on npm.
 
-Follow the [GitHub release guide](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/publishing.md) to set up your game repository. Use Node.js 24 or newer. To install the Universal Adventure Interface (UAI) command in your project, run `npm install --save-dev universal-adventure-interface@0.1.0`. If you already have this version installed globally, skip that step. Add the release scripts from the guide to your game’s `package.json`.
+Follow the [GitHub release guide](https://github.com/twiddlingbits/universal-adventure-catalog#publish-a-game) to set up your game repository. Use Node.js 24 or newer. To install the Universal Adventure Interface (UAI) command in your project, run `npm install --save-dev universal-adventure-interface@0.1.0`. If you already have this version installed globally, skip that step. Add the release scripts from the guide to your game’s `package.json`.
 
 Prepare the [listing and cover](#write-a-catalog-listing). Put them beside `module.aak.md` in a game folder such as `the-last-ferry-thinking/`. Include the media the game uses. Map the game key to its listing in `package.json` under `uai.listings`. Keep project tools, tests and private files out of the download.
 
 From a clean commit, run `npm run release` to test the game and build a `.tgz` file in `dist/`. Inspect the files before sharing them. Once the same commit is on your repository’s default branch, sign in to the GitHub CLI and run `npm run release -- --draft`. Review the draft on GitHub, then publish it when you’re ready.
 
-[Request a catalog review](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#submit-an-adventure) with a link to the published release. Include the game key, credits, permissions and playtest results. Take a Lantern reviews games separately for hosting.
+[Request a catalog review](https://github.com/twiddlingbits/universal-adventure-catalog#submit-an-adventure) with a link to the published release. Include the game key, credits, permissions and playtest results. Take a Lantern reviews games separately for hosting.
 
 ## Publish a terminal game on npm
 

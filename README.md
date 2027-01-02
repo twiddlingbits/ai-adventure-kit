@@ -71,7 +71,7 @@ Play through your scenarios yourself or ask another player. Add `--playtest` to 
 
 ## Publish your adventure
 
-For the Universal Adventure Catalog, [publish your game on GitHub](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/publishing.md) and [request a review](https://github.com/twiddlingbits/universal-adventure-catalog/blob/main/docs/contributing.md#submit-an-adventure). The catalog uses a game archive attached to a GitHub release. Only publish files you’re willing to share, including puzzle solutions. You can also [host your own game](authoring/PUBLISH.md), package a desktop app with Electron or connect a mobile client to a hosted server.
+For the Universal Adventure Catalog, [publish your game on GitHub](https://github.com/twiddlingbits/universal-adventure-catalog#publish-a-game) and [request a review](https://github.com/twiddlingbits/universal-adventure-catalog#submit-an-adventure). The catalog uses a game archive attached to a GitHub release. Only publish files you’re willing to share, including puzzle solutions. You can also [host your own game](authoring/PUBLISH.md), package a desktop app with Electron or connect a mobile client to a hosted server.
 
 ## Use the toolkit in an existing project
 
