@@ -23,8 +23,9 @@ Both players use your coding assistant as Game Master by default (`--assistant`)
 | `npx aak play` | Type moves in a scrolling terminal. This is also `npx aak play --plain`. |
 | `npx aak play --ansi` | Keep the current scene above the story in a full-screen terminal. If the terminal can’t use this layout, the text scrolls instead. |
 | `npx aak serve` | Open the address printed in the terminal to play in your browser. Leave the command running. |
+| `npx aak serve --uai` | Try the same adventure in the shared Universal Adventure Interface (UAI) browser player. The game still runs on your computer with the Game Master you chose. |
 
-In a new project, `npm start` runs the scrolling player and `npm run serve` starts the browser preview. Your coding assistant answers the opening and each move from a second terminal in the same folder.
+In a new project, `npm start` runs the scrolling player and `npm run serve` starts the browser preview. Your coding assistant answers the opening and each move from a second terminal in the same folder. To choose a port for either browser preview, add `--port 4300` to the `npx aak serve` command.
 
 If the screen stays on **The Game Master is getting ready…** or **Working…** in assistant mode, ask your assistant to check for a pending move with `npx aak gm next --wait` and reply. The command waits up to a minute for a request. If it prints `null`, the assistant can run it again.
 

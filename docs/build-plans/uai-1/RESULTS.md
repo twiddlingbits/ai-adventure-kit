@@ -1,6 +1,6 @@
 # Phase 1 · Local text session
 
-The experimental named `engine` at `ai-adventure-kit/engine` loads a relative entry through `source.read`. It declares `requires: ["ai"]`. Construction validates the module, service and listing. Only start and play call the host’s language service. The service receives private instructions, JSON input and a cancellation signal. Do not forward that data to the player.
+The initial UAI integration added the named `engine` export at `ai-adventure-kit/engine`. It loads a relative entry through `source.read`. It declares `requires: ["ai"]`. Construction validates the module, service and listing. Only start and play call the host’s language service. The service receives private instructions, JSON input and a cancellation signal. Do not forward that data to the player.
 
 The existing and draft sessions share proposal validation, notebook edits, opening and move rules. The draft session retains the notebook, scene, outcome, exchange count and two recent exchanges. It retains opening context only for the first two moves. A checkpoint includes the edition, story ID, content hash and format version. Restore returns the last public reply so a question survives a cold attach. The host owns undo, redo and named saves. A new exchange can change the dialogue without spending game time. The draft omits `turnsSpent` and signals undo eligibility separately.
 
