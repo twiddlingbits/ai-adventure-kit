@@ -23,6 +23,8 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
+      # The verification harness imports the source engine for comparison.
+      - run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Download the public default version and compare before installing
         env:
           EXPECTED: ${{ inputs.expected_sha256 }}
