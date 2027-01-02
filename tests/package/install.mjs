@@ -211,7 +211,8 @@ try {
   const [origin] = await once(registry, "message");
   execFileSync(process.execPath, ["--test", "--test-name-pattern=aak serve --uai",
     fileURLToPath(new URL("../uai/shared-preview.mjs", import.meta.url))],
-    { ...options, env: { ...options.env, AAK_TEST_CLI: bin }, stdio: "inherit", timeout: 120000 });
+    { ...options, env: { ...options.env, AI_ADVENTURE_CATALOG: "", AAK_TEST_CLI: bin },
+      stdio: "inherit", timeout: 120000 });
   Object.assign(options.env, {npm_config_registry: origin, npm_config_cache: join(root, "npm-cache"),
     npm_config_offline: "false", npm_config_fetch_retries: "0", npm_config_update_notifier: "false"});
   const template = "templates/the-last-ferry";
