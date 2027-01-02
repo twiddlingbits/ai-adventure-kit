@@ -27,14 +27,10 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
-          repository: twiddlingbits/universal-adventure-catalog
-          ref: b7e8286ec6e4e2d4d0054e789df69fc3a2910a24
-          path: .local/reviewed-catalog
+          repository: twiddlingbits/lantern-games
+          ref: 94acb7254ebbef899ecb7357a694761eb8dc92af
+          path: .local/lantern-games
           persist-credentials: false
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /catalog.json
-            /*-thinking/
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: 24
@@ -42,7 +38,7 @@ jobs:
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run test:all
         env:
-          AI_ADVENTURE_CATALOG: .local/reviewed-catalog
+          AI_ADVENTURE_CATALOG: .local/lantern-games
 
   prepare:
     needs: catalog

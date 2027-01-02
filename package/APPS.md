@@ -118,7 +118,7 @@ export function handler(folder, provider, { store, owner, namespace }) {
 
 The host supplies a transactional store, a function that identifies the player from each request and a namespace for this build and edition. Mount the handler on the game and media routes for that edition. It creates a fresh session as needed, restores the private position and calls the kit’s observer once per committed action. Opening the menu does not call the Game Master.
 
-See `universal-adventure-interface/examples/terminal/README.md` in the local UAI checkout for the shared launcher. Its public release link is pending. `runTerminal` manages the controls and starts a fresh session itself. Pass it an unstarted session, the same `services` and a `createSession` factory for restart.
+See the [shared terminal example](https://github.com/twiddlingbits/universal-adventure-interface/tree/v0.1.0/examples/terminal) for a working launcher. `runTerminal` manages the controls and starts a fresh session itself. Pass it an unstarted session, the same `services` and a `createSession` factory for restart.
 
 ## Build a browser player
 
