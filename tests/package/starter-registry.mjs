@@ -1,4 +1,4 @@
-// Serve only the packed kit and its runtime dependency to the disposable npm project.
+// Serve only the packed kit and its runtime dependencies to the disposable npm project.
 // A worker keeps answering requests while the test runs synchronous npm commands.
 import { readFileSync } from "node:fs";
 import { createServer } from "node:http";

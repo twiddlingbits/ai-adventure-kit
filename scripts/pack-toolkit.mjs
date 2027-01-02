@@ -16,7 +16,10 @@ execFileSync(process.execPath, [join(root, "node_modules/typescript/bin/tsc"), "
   {cwd:root, stdio:"inherit"});
 const manifest = JSON.parse(readFileSync(join(root, "package/package.json")));
 const { dependencies } = JSON.parse(readFileSync(join(root, "package.json")));
-manifest.dependencies = { re2js: dependencies.re2js };
+manifest.dependencies = {
+  re2js: dependencies.re2js,
+  "universal-adventure-interface": dependencies["universal-adventure-interface"]
+};
 writeFileSync(join(out, "package.json"), JSON.stringify(manifest, null, 2) + "\n");
 const guides = ["README.md", "PLAY.md", "PLAYTEST.md", "PUBLISH.md",
   "FIRST-GAME.md", "MODULE.md", "PUZZLES.md", "RPG.md",

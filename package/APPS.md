@@ -82,7 +82,7 @@ A host that runs several engines can use the experimental Universal Adventure In
 - `source.entry` is `module.aak.md`. Supply `source.listing` when opening a [listing](../authoring/PUBLISH.md#write-a-catalog-listing). Hosts can display the publisher’s `updated` date. The engine checks save compatibility separately. The host confines `source.read(relativePath)` to the game folder and returns a promise for the file bytes. Reject a missing file with `code: 'ENOENT'` so a text game can omit `images/images.json`. Propagate other errors.
 - `services.callLanguageModel` takes private instructions, input and a cancellation signal and returns a promise for the model’s answer as text. Thinking requires this service even for text games. Keep credentials, model choice and spending limits in the trusted host.
 
-With a local build of UAI, a custom player can start a session and route input through the shared controls.
+Run `npm install universal-adventure-interface@latest` in your host project. A custom player can start a session and route input through the shared controls.
 
 ```js
 import { engine } from 'ai-adventure-kit/engine'

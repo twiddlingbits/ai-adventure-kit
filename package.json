@@ -27,6 +27,7 @@
   },
   "dependencies": {
     "pg": "8.23.1",
-    "re2js": "2.11.0"
+    "re2js": "2.11.0",
+    "universal-adventure-interface": "latest"
   }
 }

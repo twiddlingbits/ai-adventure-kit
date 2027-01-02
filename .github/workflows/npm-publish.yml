@@ -36,7 +36,13 @@ jobs:
           node-version: 24
           package-manager-cache: false
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: npm run test:all
+      - name: Test against the current UAI release
+        run: |
+          npm install --no-save --prefer-online --ignore-scripts --no-audit --no-fund universal-adventure-interface@latest
+          installed=$(jq -r .version node_modules/universal-adventure-interface/package.json)
+          echo "Testing universal-adventure-interface@$installed"
+          test "$installed" = "$(npm view universal-adventure-interface@latest version --prefer-online)"
+      - run: npm run test:all && npm run test:uai
         env:
           AI_ADVENTURE_CATALOG: .local/aw-uai-kit-adventures
 

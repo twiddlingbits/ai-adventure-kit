@@ -77,10 +77,10 @@ For every new Thinking game, maintainers add a sample scene in `tests/opening.js
 
 ### Rehearse the shared browser player locally
 
-Use a reviewed local build of Universal Adventure Interface that includes the browser assets and the `/server`, `/web` and `/walk` exports. Install its archive in this development checkout. Leave the package manifest and lockfile unchanged. The rehearsal is opt-in. Plain `aak serve` continues to use the native preview.
+`aak serve --uai` loads the published Universal Adventure Interface server. Plain `aak serve` uses the native preview. After `npm ci`, refresh UAI to test the current npm release just as the release workflow does.
 
 ```powershell
-npm install --offline --ignore-scripts --no-save --package-lock=false --no-audit --no-fund ./path-to-local-uai.tgz
+npm install --no-save --ignore-scripts universal-adventure-interface@latest
 $env:AI_ADVENTURE_CATALOG = 'C:/aw-uai-kit-adventures'
 npm run test:uai
 node tests/uai/dragon-preview.mjs

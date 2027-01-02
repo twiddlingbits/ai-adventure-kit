@@ -193,14 +193,25 @@ try {
   // Exercise the public create command without publishing a candidate or
   // letting an older package with the same version slip into the draft.
   const readJSON = file => JSON.parse(readFileSync(file, "utf8"));
-  const dependency = join(root, "node_modules/re2js");
-  const [re2] = JSON.parse(execFileSync(process.execPath, [process.env.npm_execpath,
-    "pack", "--ignore-scripts", "--offline", "--json", dependency], options));
+  const installedKit = readJSON(join(pkg, "package.json"));
+  assert.equal(installedKit.dependencies["universal-adventure-interface"], "latest");
+  // Mirror the runtime dependency tree from the clean install for offline starter creation.
+  const installedDependencies = Object.keys(readJSON(join(root, "package-lock.json")).packages)
+    .filter(path => path && path !== "node_modules/" + manifest.name)
+    .map(path => {
+      const directory = join(root, path);
+      const [packed] = JSON.parse(execFileSync(process.execPath, [process.env.npm_execpath,
+        "pack", "--ignore-scripts", "--offline", "--json", directory], options));
+      return { manifest: readJSON(join(directory, "package.json")), archive: join(root, packed.filename) };
+    });
   registry = new Worker(new URL("./starter-registry.mjs", import.meta.url), {workerData: [
-    { manifest: readJSON(join(pkg, "package.json")), archive },
-    { manifest: readJSON(join(dependency, "package.json")), archive: join(root, re2.filename) }
+    { manifest: installedKit, archive },
+    ...installedDependencies
   ]});
   const [origin] = await once(registry, "message");
+  execFileSync(process.execPath, ["--test", "--test-name-pattern=aak serve --uai",
+    fileURLToPath(new URL("../uai/shared-preview.mjs", import.meta.url))],
+    { ...options, env: { ...options.env, AAK_TEST_CLI: bin }, stdio: "inherit", timeout: 120000 });
   Object.assign(options.env, {npm_config_registry: origin, npm_config_cache: join(root, "npm-cache"),
     npm_config_offline: "false", npm_config_fetch_retries: "0", npm_config_update_notifier: "false"});
   const template = "templates/the-last-ferry";
