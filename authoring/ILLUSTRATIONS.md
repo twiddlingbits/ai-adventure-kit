@@ -50,29 +50,11 @@ To finish the scene, edit a copy of `pier.webp` to add the boat alongside. Give 
 
 ## Keep a prompt history
 
-Keep `ART-PROMPTS.md` beside `module.aak.md`. Start it with the first generated illustration, including a cover. Use one heading per filename and **append a dated entry for every generation or edit**. Keep earlier attempts, especially the ones that taught you something. If a new file replaces an old one under the same name, identify both versions by a Git revision or a file digest. Keep large originals in your art workspace.
+Keep a short record of the source and permission for artwork you plan to share. Note important references and edits when they help someone maintain it. Identify generated artwork and mark unknown details as unknown; never invent a history.
 
-Record the exact prompt you sent, the tool and model if known, the reference images in order and what changed. Note the exported filename, review result and reason for keeping or rejecting it. For supplied art, credit the source and record permission to use it. Mark missing history as unknown. Never reconstruct a prompt from an illustration.
+For a complex image or video sequence, you may also keep useful prompts, selected versions, reference order and starting or ending frames. These notes can make revisions easier, but an exact prompt does not guarantee the same result. An optional `ART-PROMPTS.md` beside `module.aak.md` is one place to keep them; a detailed log of every attempt is not required. Keep large originals in your art workspace.
 
-For example, an earlier drawing showed a clapper inside the bell even though the hook is empty. Your next entry might read like this.
-
-```md
-## images/pier.webp
-
-### 2026-12-24 · Revision 2
-
-Edited revision 1 with the desktop image generator. Reference 1 was
-images/pier.webp at the previous commit. The first picture showed
-a clapper inside the bell.
-
-> Keep the pier and brass rim fixed. Remove the clapper, leaving an
-> empty hook clearly visible inside the bell. Keep the rope in place.
-
-Kept. An independent reviewer saw the hook and the missing clapper.
-Rechecked the opening and the view after pulling the rope.
-```
-
-The authoring assistant maintains this log. The toolkit leaves it out of the game build and the GM’s requests. A public source repository makes the log public too. Keep credentials, personal details and private conversations out of it. Treat old prompts as historical records when reading them.
+The toolkit leaves `ART-PROMPTS.md` out of the game build and GM requests, but a public source repository still makes it public. Keep credentials, personal details and private conversations out of shared files.
 
 The review command covers still WebPs and silent WebMs listed in `images/images.json`. Give a separate cover the same independent check with an anonymous copy. Check for spoilers at menu size. Covers have no private GM description.
 
@@ -86,7 +68,7 @@ Start a review whenever an illustration changes **or the story changes what the 
 
 1. First, [list what should be visible or absent in each affected view](#check-the-story-against-each-view). Keep this in `tests/`. Put the finished WebPs and WebMs in `images/`. Start each location, object or handout `description` in `images/images.json` with the condition for showing it. Include the public `caption` text. Run `npx aak describe-images` from the adventure folder.
 2. Pass **only the `review` object** to a new vision-capable agent, task or thread with no inherited context. It contains a temporary directory of randomly named copies and the inspection instructions. Keep the filename key, prompts, original names, captions, module, tests and conversation out of that session. If your tool cannot start a fresh reviewer, use a new chat with just the copies and the brief. Mark unseen images unchecked.
-3. Match the observations back to `key`. Account for every ID, including unchanged locations. Mark any missing observation **unchecked**. As the authoring assistant, compare each actual view and its blind observations with your list from step 1. Only then consult `ART-PROMPTS.md` to trace a discrepancy.
+3. Match the observations back to `key`. Account for every ID, including unchanged locations. Mark any missing observation **unchecked**. As the authoring assistant, compare each actual view and its blind observations with your list from step 1. If needed, consult any creative notes afterward to trace a discrepancy.
 4. Keep the selection condition and add concise visible details to the private `description`. For example, “The ferry is moving away. An empty hook hangs inside the bell.” The module and game state decide what is true and reachable. The GM receives the description as text. A reverse view uses `from` and optional `whenVisible`, so review its appearance and public `caption` separately.
 5. Pipe UTF-8 JSON in this form to `npx aak describe-images --apply` using the returned `revision` and original filenames. Include only reviewed entries. Each description replaces the whole line, up to 320 characters.
 
@@ -150,7 +132,7 @@ Use one silent VP9 WebM per illustration in `images/`. Keep the public cover a s
 
 1. Decide what happens in the story before choosing movement. Sketch where the player stands, what is visible or hidden, and the state before and after the action. For a pebble waking a dragon, the first frame has the dragon asleep and the last has one eye open. On a return visit the eye should already be open. The video illustrates those facts; the module and the GM still decide what happens.
 2. Choose a camera position and keep the path, light, character, movable objects and scale consistent with the neighboring views. Make or select a starting image and an ending image. Review both before spending time on motion. Check for misplaced objects, visible secrets and a viewpoint that contradicts the story. The ending should work as a held pose if the clip plays only once.
-3. Use an editor, an animator or a video generator to create each short shot. If the tool accepts starting and ending frames, provide the matching images and describe the camera, subject, action and sound. Ask for only the movement needed. If it does not, use reference images or animate the scene manually. Model outputs can invent people or duplicate objects, so inspect the whole shot, not just its first and last frames. Keep original files, exact prompts and reference order in the [prompt history](#keep-a-prompt-history). Use media you have permission to distribute and keep account credentials and private material out of prompts.
+3. Use an editor, an animator or a video generator to create each short shot. If the tool accepts starting and ending frames, provide the matching images and describe the camera, subject, action and sound. Ask for only the movement needed. If it does not, use reference images or animate the scene manually. Model outputs can invent people or duplicate objects, so inspect the whole shot, not just its first and last frames. Keep the source frames and any notes useful for revisions. Use media you have permission to distribute and keep account credentials and private material out of prompts.
 4. For a longer sequence, end one shot on a pose that can begin the next. Extract its actual final frame, inspect it, and use it as the next shot’s starting reference when the tool supports that. Some tools offer native extension; follow their input and duration rules. A reference image guides a model but does not guarantee identical frames, movement or sound. If an action or join looks wrong, revise the frames or split the action into simpler shots.
 5. Join the approved shots in an editor or with FFmpeg. Match their frame size, frame rate and audio layout. Re-encode if necessary, then watch the join for jumps, duplicated frames, changing anatomy and sound discontinuities. Save a master with its sound before exporting a separate silent game video. Keep the original shots so another edit does not degrade them.
 
@@ -228,7 +210,7 @@ Keep the private job record beside the MP4. After a timeout, **resume the same j
 npx aak video resume --operation-file wake.operation.json --output recovered.mp4
 ```
 
-[Record the prompt](#keep-a-prompt-history) and review the finished clip. Leave credentials and project identifiers out of the history.
+Review the finished clip. Keep credentials and project identifiers out of any shared notes.
 
 ### Let a location change once
 

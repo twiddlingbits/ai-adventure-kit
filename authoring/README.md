@@ -29,7 +29,7 @@ Run npx -y ai-adventure-kit create the-last-ferry. Follow AGENTS.md in the new f
 
 [Module reference](MODULE.md) · [Plan the illustrations](ILLUSTRATIONS.md) · [Write an RPG with an AI Game Master](RPG.md) · [Design a puzzle](PUZZLES.md)
 
-When you create or revise art, [keep a prompt history](ILLUSTRATIONS.md#keep-a-prompt-history) beside the adventure. Ask a fresh reviewer to [describe the finished illustrations](ILLUSTRATIONS.md#describe-the-finished-illustrations) before your assistant updates the Game Master’s picture list.
+When you create or revise art, ask a fresh reviewer to [describe the finished illustrations](ILLUSTRATIONS.md#describe-the-finished-illustrations) before your assistant updates the Game Master’s picture list.
 
 ## Playtest your own adventure
 

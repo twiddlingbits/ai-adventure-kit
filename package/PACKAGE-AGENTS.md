@@ -38,4 +38,4 @@ For Thinking video, check “Prerequisites” in `authoring/ILLUSTRATIONS.md`. U
 
 After a story or art change, follow “Check the story against each view” in `authoring/ILLUSTRATIONS.md`. Include unchanged backgrounds in blind review. Separately compare the expected details with the actual location art for each relevant state. An icon alone cannot pass this check. Report missing, unexpected and unchecked details.
 
-For generated art, follow “Keep a prompt history” in `authoring/ILLUSTRATIONS.md`. Append each prompt and revision to the adventure’s `ART-PROMPTS.md`. After export, give only the `review` object from `npx aak describe-images` to an independent visual reviewer without inherited context. Follow the guide for comparison and corrections.
+You may keep useful creative notes in `ART-PROMPTS.md`; record source and permission for artwork you share. After export, give only the `review` object from `npx aak describe-images` to an independent visual reviewer without inherited context. Follow the guide for comparison and corrections.

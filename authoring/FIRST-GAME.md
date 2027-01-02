@@ -20,7 +20,7 @@ The last ferry is pulling away. The sign says “RING FOR SERVICE” but the bel
 
 1. [Create the starter](./#playtest-your-own-adventure) and [play it](PLAY.md). In *The Last Ferry*, try pulling the rope. What happens when you try something else?
 2. Read [the module](RPG.md#a-complete-module). Change one fact in `module.aak.md`, such as how much the captain can see. Restart the preview and start a new game. Does she respond differently?
-3. [Illustrate the pier](ILLUSTRATIONS.md). [Record each prompt](ILLUSTRATIONS.md#keep-a-prompt-history) in `ART-PROMPTS.md` and [check the finished pictures](ILLUSTRATIONS.md#describe-the-finished-illustrations). What changes when the ferry returns?
+3. [Illustrate the pier](ILLUSTRATIONS.md) and [check the finished pictures](ILLUSTRATIONS.md#describe-the-finished-illustrations). What changes when the ferry returns?
 4. Compare a typed move with the same action using the pictures. What could a player tell from the art that the opening never said?
 
 You can also play with text alone. Leave out the `images/` folder and make sure every clue still works in words.

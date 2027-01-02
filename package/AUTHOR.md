@@ -28,7 +28,7 @@ For sound effects and music, read `EFFECTS.md`. A single `ambience` track can be
 
 After a story or art change, list what should be visible or absent in each affected view in `tests/`. Include unchanged backgrounds, the opening, return visits and other relevant states. Keep this list private from the blind reviewer. Follow “Check the story against each view” in `ILLUSTRATIONS.md`.
 
-Follow “Keep a prompt history” in the Thinking guide’s `ILLUSTRATIONS.md`. Append every generation or edit to `ART-PROMPTS.md` in this folder. Include filename, date, exact prompt, tool, ordered references, revision and review result. Keep prior attempts. Leave personal information out.
+Record the source and permission for artwork you share. You may keep useful prompts and references in `ART-PROMPTS.md`, especially for complex sequences. Leave personal information out of shared files.
 
 After exporting the still WebPs or silent VP9 WebMs, run `npx aak describe-images`. Send **only** `review` to an independent vision agent or thread with no inherited context. Withhold this chat, original filenames, prompts, caption text, module and tests. Watch at normal speed. A WebM plays once by default. Use `loopStart` in seconds to repeat from that time, including `0` for the whole file. Put a keyframe there. Verify the join or held final pose, apparent state changes, Replay and targets on desktop and phone. Mark unseen intervals unchecked. Compare observations afterward. Preserve selection conditions when applying descriptions. Recheck edited art independently. Correct clear prompt mistakes and report them. Ask the author about story or clue changes. A review-only request permits no edits.
 

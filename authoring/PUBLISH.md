@@ -110,7 +110,7 @@ Sign in with `npm login` and publish the reviewed archive with `npm publish /pat
 2. [Release your game on GitHub](#release-your-game-on-github). Check that the game ID in the listing matches the module.
 3. In your catalog review request, say that you would like Take a Lantern to host the game. Link the listing and summarize both playtests.
 
-For generated art, check the [prompt history](ILLUSTRATIONS.md#keep-a-prompt-history) for private material before sharing your source.
+Check your source files and any creative notes for private material before sharing them.
 
 ### Write a catalog listing
 
